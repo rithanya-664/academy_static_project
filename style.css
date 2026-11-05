@@ -16,7 +16,6 @@ nav{
     display: flex;      
     justify-content: space-between; 
     align-items: center;
-    white-space: nowrap;
     width:100%;
     }
 
@@ -50,7 +49,7 @@ a:hover, li:hover{
 
 .message{
   width: 100%;
-  background: rgb(120, 55, 9);
+   background: rgb(120, 55, 9); /*particular formet */
   color:white;
   padding: 12px;
 }
@@ -61,10 +60,10 @@ a:hover, li:hover{
 }
 
 .announcement span{
-  color:white;
+  color:#ffffff;
   padding:10px;
   font-size:15px;
-  font: weight 500;
+  font-weight: 500;
   letter-spacing: 1px;
 }
 
@@ -75,7 +74,7 @@ a:hover, li:hover{
     min-height:80vh;
     
     background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), 
-                url(Assets/1st\ pic.jpg) no-repeat center center/cover;
+                url("Assets/1st_pic.jpg") no-repeat center/cover;
     
     display:flex;
     align-items:center; 
@@ -94,7 +93,7 @@ a:hover, li:hover{
 
 
 .small_line{
-    background:rgba(100, 100, 100, 0.35); 
+    background:rgb(100, 100, 100, 0.35); 
     padding:20px;
     border-left:4px solid rgb(186, 85, 42);
     color:white;
