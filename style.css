@@ -49,7 +49,7 @@ a:hover, li:hover{
 
 .message{
   width: 100%;
-   background: rgb(120, 55, 9); /*particular formet */
+   background: rgb(120, 55, 9); /*particular format */
   color:white;
   padding: 12px;
 }
@@ -74,7 +74,7 @@ a:hover, li:hover{
     min-height:80vh;
     
     background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), 
-                url("Assets/1st_pic.jpg") no-repeat center/cover;
+                url("Assets/1st_pic.jpg") no-repeat center center/cover;
     
     display:flex;
     align-items:center; 
